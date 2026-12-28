@@ -2,7 +2,7 @@ import os
 import requests
 import streamlit as st
 
-API = os.getenv("API_URL", "http://127.0.0.1:8000")
+API = os.getenv("API_URL", "https://smartcampus-ai-bootcamp-4.onrender.com/")
 st.title("Telco customer churn")
 with st.form("predict"):
     tenure = st.number_input("Tenure (months)", min_value=0, value=2)
