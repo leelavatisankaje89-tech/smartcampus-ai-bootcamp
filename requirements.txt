@@ -9,4 +9,4 @@ pydantic
 streamlit==1.46.1
 requests
 pytest
-httpxc
+httpx
